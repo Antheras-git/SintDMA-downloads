@@ -4,6 +4,10 @@ Official drivers, diagnostics, firmware tools, and loaders for SintDMA hardware.
 
 All release assets and extra archives are hosted on the [V1.0.0 Release](https://github.com/Antheras-git/SintDMA-downloads/releases/tag/V1.0.0).
 
+## SintDMA Flashing Tool
+
+- [`SintDMA.exe`]([https://github.com/Antheras-git/SintDMA-downloads/releases/download/V1.0.0/sintcheck.exe](https://github.com/Antheras-git/SintDMA-downloads/releases/download/V1.0.0/SintDMA.exe))
+
 ## SintCheck (Pre-Flight Diagnostic & Benchmark Tool)
 
 - [`sintcheck.exe`](https://github.com/Antheras-git/SintDMA-downloads/releases/download/V1.0.0/sintcheck.exe)
