@@ -2,7 +2,7 @@
 
 Official drivers, firmware tools, and loaders for SintDMA hardware.
 
-All release assets and extra archives are hosted on the [v1.0.0 Release](https://github.com/Antheras-git/SintDMA-downloads/releases/tag/v1.0.0).
+All release assets and extra archives are hosted on the [V1.0.0 Release](https://github.com/Antheras-git/SintDMA-downloads/releases/tag/V1.0.0).
 
 ## JTAG Drivers for DMA
 
@@ -15,7 +15,7 @@ All release assets and extra archives are hosted on the [v1.0.0 Release](https:/
 
 ## Makcu Flash V2
 
-- [`MAKCM_v2_files-main.zip`](https://github.com/Antheras-git/SintDMA-downloads/releases/download/v1.0.0/MAKCM_v2_files-main.zip) *(available under the v1.0.0 release assets)*
+- [`MAKCM_v2_files-main.zip`](https://github.com/Antheras-git/SintDMA-downloads/releases/download/V1.0.0/MAKCM_v2_files-main.zip) *(available under the V1.0.0 release assets)*
 
 ## DMA Firmware Flashing (SintDMA Tool)
 
@@ -25,6 +25,6 @@ All release assets and extra archives are hosted on the [v1.0.0 Release](https:/
 
 - [`SintLoaderV2.exe`](https://github.com/Antheras-git/SintDMA-downloads/raw/main/SintLoaderV2.exe)
 
-## Additional v1.0.0 Release Files
+## Additional V1.0.0 Release Files
 
-Looking for other files attached to `v1.0.0`? Open the [v1.0.0 Releases Assets](https://github.com/Antheras-git/SintDMA-downloads/releases/tag/v1.0.0) page to browse and download all release attachments directly.
+Looking for other files attached to `V1.0.0`? Open the [V1.0.0 Releases Assets](https://github.com/Antheras-git/SintDMA-downloads/releases/tag/V1.0.0) page to browse and download all release attachments directly.
