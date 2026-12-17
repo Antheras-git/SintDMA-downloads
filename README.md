@@ -6,7 +6,7 @@ All release assets and extra archives are hosted on the [V1.0.0 Release](https:/
 
 ## SintDMA Flashing Tool
 
-- [`SintDMA.exe`]([https://github.com/Antheras-git/SintDMA-downloads/releases/download/V1.0.0/sintcheck.exe])
+- [`SintDMA.exe`](https://github.com/Antheras-git/SintDMA-downloads/releases/download/V1.0.0/SintDMA.exe)
 
 ## SintCheck (Pre-Flight Diagnostic & Benchmark Tool)
 
